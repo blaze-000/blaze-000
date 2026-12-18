@@ -25,8 +25,6 @@
 - 🌍 Based in **Kathmandu, Nepal**
 - 🧠 I love turning ideas into **clean, interactive products**
 - 🌱 I’m currently learning **Go lang!!!**
-- 🏢 Currently:
-  - **Frontend Developer** at **Nomor LLC**
 - 💬 Ask me about **React, Next.js, TypeScript, Node.js, and modern UI/UX**
 - ⚡ Fun fact: Explore me, you will find me the most amazing guy.
 - 📫 Reach me at **mail@asmitsah.com.np**
