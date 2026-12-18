@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=E6B566&center=true&vCenter=true&width=900&lines=Full+Stack+Developer+from+Kathmandu%2C+Nepal;Frontend+Developer+at+Nomor+LLC;I+build+clean%2C+user-friendly+digital+experiences" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=E6B566&center=true&vCenter=true&width=900&lines=Full+Stack+Developer+from+Kathmandu%2C+Nepal;I+build+clean%2C+user-friendly+digital+experiences" alt="Typing SVG" />
   </a>
 </p>
 
